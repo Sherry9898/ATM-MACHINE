@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ATM Simulator",
+  "description": "A high-fidelity, modern dark-mode ATM simulator featuring authentication, transactions, and receipt generation with a realistic interface.",
+  "requestFramePermissions": []
+}
